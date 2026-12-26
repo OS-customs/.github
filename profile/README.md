@@ -6,7 +6,7 @@
 
 ### Top Island 0.0.1
 
-[Top Island](https://github.com/OS-customs/demo-repository) — автономный виджет рабочего стола в стиле Dynamic Island для Windows 10 / 11. Компактная капсула у верхнего края экрана раскрывается в карточку с вкладками и сама сворачивается, когда перестаёт быть нужной.
+[Top Island](https://github.com/OS-customs/top-island) — автономный виджет рабочего стола в стиле Dynamic Island для Windows 10 / 11. Компактная капсула у верхнего края экрана раскрывается в карточку с вкладками и сама сворачивается, когда перестаёт быть нужной.
 
 - медиаплеер на базе SMTC, погода, часы, статистика системы и кольца загрузки ЦП / ГП / ОЗУ;
 - таймер, секундомер, локальные заметки и напоминания;
@@ -14,7 +14,7 @@
 - телеметрия и переключение режимов MECHREVO;
 - темы Classic / Glass / Aurora / Sunset, компактный кликабельный язычок, поддержка двух мониторов.
 
-[Скачать последний релиз](https://github.com/OS-customs/demo-repository/releases/latest) · [Исходный код](https://github.com/OS-customs/demo-repository) · [Обсуждения](https://github.com/orgs/OS-customs/discussions)
+[Скачать последний релиз](https://github.com/OS-customs/top-island/releases/latest) · [Исходный код](https://github.com/OS-customs/top-island) · [Обсуждения](https://github.com/orgs/OS-customs/discussions)
 
 ## Ссылки
 
